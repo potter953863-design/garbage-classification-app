@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project specific
+# Keep these files but ignore if they contain sensitive data
+# *.db  # Uncomment if you want to ignore all databases
+auth.db  # Ignore auth database (not used)
+
+# Model files (large, can be regenerated)
+# Uncomment if you want to ignore model files
+# best_model.pth
+
+# Generated images (can be regenerated)
+# Uncomment if you want to ignore generated images
+# distribution.png
+# confusion_matrix.png
+# confusion_matrix_data.npz
+
+# Logs
+*.log
+*.log.*
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
